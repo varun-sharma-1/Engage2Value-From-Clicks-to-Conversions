@@ -4,7 +4,7 @@ This project predicts purchase value from multi-session digital behavior using m
 
 - Objective: Link engagement signals (clicks, visits, interactions) to purchase outcomes.
 
-- Method: Behavioral feature engineering + regression/ensemble ML models.
+- Method: Behavioral feature engineering + regression/ensemble ML models(decision trees).
 
 - Result: Achieved an R² score of 0.57, indicating the model explains 57% of the variance in purchase value. This reflects a moderately strong predictive ability given the complexity and noise in consumer behavior data.
 
